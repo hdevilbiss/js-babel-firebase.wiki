@@ -9,3 +9,7 @@ Source: [babeljs.io](https://babeljs.io/docs/en)
 1. Alternatively, edit the `build` and `watch` scripts in `package.json` to direct Babel to your JS folder.
 1. Use **`npm run build`** to manually compile JavaScript to the `public` folder.
 1. Auto-compile every time you save an update using `npm run watch`.
+
+## Next Step
+
+### 🔗 **[Go to the Firebase Wiki page](https://github.com/hdevilbiss/js-babel-firebase/wiki/Deploy-with-Firebase)**

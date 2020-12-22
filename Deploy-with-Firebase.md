@@ -1,8 +1,18 @@
 # Deploying vanilla JavaScript with Firebase
 
+Firebase is a Google Backend as a Service (BaaS) provider which makes deploying JavaScript projects easy and [free-until-you-get-big](https://firebase.google.com/pricing/).
+
+## Shout-out
+
+📹🔥 Thanks to [Fireship](https://www.youtube.com/watch?v=q5J5ho7YUhA) for providing informative tutorials on YouTube. The Fireship tutorial for Firebase will get you setup not only with static hosting, but also user authentication with Google, a NoSQL database, and database rules.
+
+### 🔗 **[Go to Fireship tutorial on YouTube](https://www.youtube.com/watch?v=q5J5ho7YUhA)**
+
+However, if you are only interested in hosting static files, then you here are the main steps needed for hosting and deployment.
+
 ## Create a Firebase Project
 
-🔗 Link to the [Firebase console](https://console.firebase.google.com/u/0/)
+### 🔗 Link to the [Firebase console](https://console.firebase.google.com/u/0/)
 
 You will need to add Firebase scripts to your HTML document.
 
@@ -56,3 +66,8 @@ jobs:
               env:
                   FIREBASE_CLI_PREVIEWS: hostingchannels
 ```
+
+### Additional Links
+
+- Home page for the [official Firebase documentation](https://firebase.google.com/docs/)
+- [Firebase web setup documentation](https://firebase.google.com/docs/web/setup)
